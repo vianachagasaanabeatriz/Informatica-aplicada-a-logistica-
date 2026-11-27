@@ -35,9 +35,13 @@ https://github.com/user-attachments/assets/2758e669-6c23-4f80-9e8e-8ca44f1bcd8c
 
 # 📊 Atividade 9 – Expectativa de vida no mundo
 <img width="1746" height="984" alt="image" src="https://github.com/user-attachments/assets/cd72c120-7297-49b1-aeab-7c9c506995fc" />
-
 ---
 
+# 📊 Atividade 9 – Regressão linear
+<img width="929" height="598" alt="image" src="https://github.com/user-attachments/assets/d3ef840f-a462-439d-a6fc-22c728cca85c" />
+
+
+---
 # 📊 Atividade 8 – Análise de Dados Ice Cream no Excel
 
 <img width="900" height="554" alt="image" src="https://github.com/user-attachments/assets/a31d1abe-9111-48c7-8971-12776ef2b86f" />
