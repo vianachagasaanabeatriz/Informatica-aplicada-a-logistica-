@@ -40,6 +40,8 @@ https://github.com/user-attachments/assets/2758e669-6c23-4f80-9e8e-8ca44f1bcd8c
 
 # 📊 Atividade 8 – Análise de Dados Ice Cream no Excel
 
+<img width="900" height="554" alt="image" src="https://github.com/user-attachments/assets/a31d1abe-9111-48c7-8971-12776ef2b86f" />
+
 ### 📁 Arquivos da Atividade 08
 ➡️ [Acessar a pasta da Atividade 08](./Atividade-08/)
 
